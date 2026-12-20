@@ -1,0 +1,17 @@
+{
+  "name": "red-railtime",
+  "version": "1.17.0",
+  "description": "RED RailTime – SETG- & HHPI-Dienstplanregeln (1 Umlauf = 1 Schicht, Auto-V1/A1 ±30 Min.), Lexware Office API inkl. schaltbarer RBU-Anlage & RBU-PDF-Archiv, 2-tägige Kalender- & RBU-Darstellung, Auto-VMA & VL/VWL, Abgegeben-Status, Multi-Batch-KI-Scan & privater Handy-Tablet-Live-Sync (Android APK)",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0",
+    "@capacitor-community/background-geolocation": "^1.2.21"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}
